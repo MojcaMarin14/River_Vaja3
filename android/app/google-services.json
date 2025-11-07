@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1001691556463",
+    "project_id": "rvir-2342",
+    "storage_bucket": "rvir-2342.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001691556463:android:41df848c489c45a7e23b9a",
+        "android_client_info": {
+          "package_name": "com.example.weather_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD36HxmGzG-uE9okiGKBJv_sPUSCPozN3g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
