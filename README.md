@@ -1,16 +1,40 @@
-# weather_app
+# Weather App (Flutter + Firebase + Dio)
 
-A new Flutter project.
+Preprosta Flutter mobilna aplikacija, ki prikazuje trenutno vreme in večdnevno napoved za izbrano mesto.
+Uporabnik se lahko prijavi prek Firebase avtentikacije (Google ali e-pošta/geslo).
 
-## Getting Started
+## Funkcionalnosti
 
-This project is a starting point for a Flutter application.
+* Prijava uporabnika (Firebase Authentication)
+* Pridobivanje trenutnega vremena in 5-dnevne napovedi (OpenWeatherMap API)
+* Iskanje po mestu z možnostjo menjave lokacije
+* API klici izvedeni s pomočjo knjižnice Dio
+* Uporaba `.env` datoteke za shranjevanje API ključa
 
-A few resources to get you started if this is your first Flutter project:
+## Tehnologije
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* Flutter
+* Firebase Authentication
+* Dio (HTTP klient)
+* OpenWeatherMap API
+* flutter_dotenv
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Navodila za zagon
+
+1. Ustvari `.env` datoteko v korenu projekta:
+
+   ```env
+   OPENWEATHER_API_KEY=your_api_key_here
+   ```
+2. Poveži projekt s Firebase (uporabi `flutterfire configure`).
+3. Namesti odvisnosti in zaženi aplikacijo:
+
+   ```bash
+   flutter pub get
+   flutter run
+   ```
+
+## Avtor
+
+Mojca Marin, 2025
+Projekt za predmet RViR (Vaja 3)
